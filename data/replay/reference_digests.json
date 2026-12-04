@@ -1,0 +1,20 @@
+{
+  "CYP3A4": {
+    "clean_sha256": "48019011b2d6593a2a5dc2cbaa98397cd89b853191cb582f6557286982616817",
+    "split_sha256": "596f76c6956b10f68d388186c721c79af75170755bebc18eafb751f4057a385b",
+    "cv_sha256": "6ae19d7533a6e4d76587e09b34481c3ed2bee9da080f45d3cef385b117ce4715",
+    "n": 925,
+    "compound_group_digest": "2ac2d9ce846a67505ae0fd42be3ea537ca409fe426c06c7914152eb2cd6d71f8",
+    "fingerprint_sha256": "d46c211f53d7c30ec07fdd9911acdcfa88975346763d3d1325e268e3900d02b7",
+    "descriptors_sha256": "77c47ea34a639b70196b0b0447ab833998d22bade97cac36073fcef1999994b4"
+  },
+  "hERG": {
+    "clean_sha256": "9d6f79b608edf41bb71a9d4b34b663e4672f9d47548bfbc22e9051c834e73d1d",
+    "split_sha256": "8d254cd300f0b5b815da3e2eabfe597e721df266ccfd2191809aed3356726ca9",
+    "cv_sha256": "74db43ff0a02b7a665d4842f7f33e095caae23b945ec849cc638871d96dde6df",
+    "n": 3034,
+    "compound_group_digest": "b82c0215d66fc6fe2c8d0b1d4e074dd2db0bc6075e2e21b96eba04a1765589ba",
+    "fingerprint_sha256": "83cc9cf270178b840266ba285c3a7f21e934329876b60dea6d8afe01b2016280",
+    "descriptors_sha256": "6308eaa5ecaba6fc3e8043866ff3449df280ed9ead1b261d0570860922a81973"
+  }
+}

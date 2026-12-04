@@ -1,0 +1,345 @@
+{
+  "project": "QSAR & MACHINE LEARNING",
+  "batch": "02A",
+  "version": "1.0",
+  "status": "FROZEN_PENDING_AUTHOR_APPROVAL",
+  "frozen_utc": "2026-12-02T19:13:37.209831+00:00",
+  "author_approval": false,
+  "training_allowed_in_02A": false,
+  "models_fitted_in_02A": 0,
+  "next_stage": "03A only after explicit author approval of datasets and protocol",
+  "data_selection_uses_predictive_performance": false,
+  "datasets": {
+    "regression": {
+      "aid": 1645841,
+      "response": "pAC50 = 6 - log10(AC50_uM)",
+      "scope": "same NCATS P450-Glo CYP3A4 assay, complete inhibitory curves; all populated repeats must pass QC; conditional potency model",
+      "source_version": 1,
+      "revision": 1,
+      "clean_sha256": "48019011b2d6593a2a5dc2cbaa98397cd89b853191cb582f6557286982616817",
+      "n": 925,
+      "history_policy": "all groups connected to any valid component in all1500 R1 source rows, and all acyclic groups, DEVELOPMENT_ONLY; never a new confirmatory test",
+      "historical_keys_sha256": "231f4e897476dcd09f18b7c77a817073d2d36e5411a5a38394a1dc7743a3505c"
+    },
+    "classification": {
+      "aid": 588834,
+      "response": "depositor Active+Inhibitor =1; Inactive+Inactive=0; exclude ambiguous/contradictory",
+      "scope": "assay-defined hERG BacMam U2OS FluxOR outcome, over the original row-specific concentration series; not a uniform concentration cutoff, patch-clamp potency, clinical outcome or isoform-specific prediction",
+      "source_version": 2,
+      "revision": 1,
+      "clean_sha256": "9d6f79b608edf41bb71a9d4b34b663e4672f9d47548bfbc22e9051c834e73d1d",
+      "n": 3034,
+      "class_counts": {
+        "0": 2750,
+        "1": 284
+      },
+      "annotation_warning": "PubChem target NP_001191727.1 is KCNH2 isoform d. Commercial BacMam construct sequence not independently supplied, so no assertion that experimental channel equals this reference isoform. Common functional target/protocol is established; exact construct genotype remains unspecified."
+    }
+  },
+  "source_quality_rules": {
+    "path": "config/source_rules.json",
+    "sha256": "4fbfa34fd95b7b9b7a156e2dcd8e8ec94d4918d43bf3b9e52079f5928b3fdb68",
+    "frozen_before_activity_retrieval": true,
+    "alter_after_performance": false
+  },
+  "acceptance": {
+    "regression": {
+      "unique_min": 300,
+      "preferred": [
+        500,
+        5000
+      ],
+      "connected_groups_min": 50,
+      "P95_P5_min": 1,
+      "test_n_min": 60,
+      "test_groups_min": 10
+    },
+    "classification": {
+      "unique_min": 1000,
+      "minority_min": 150,
+      "groups_min": 100,
+      "test_n_min": 200,
+      "test_each_class_min": 25,
+      "test_groups_min": 10,
+      "each_CV_train_and_validation_class_min": 10
+    },
+    "test_structure_fraction": [
+      0.15,
+      0.25
+    ],
+    "thresholds_are_project_design_not_OECD_rules": true
+  },
+  "structures": {
+    "training": "RDKit sanitized canonical isomeric SMILES; keep raw, stereochemistry, charge. Reject multicomponent or invalid; no routine salt stripping or tautomer/charge alteration.",
+    "grouping": "Connected union of original+normalized nonisomeric Bemis-Murcko scaffolds and Cleanup/Uncharger/canonical-tautomer equivalence. Empty scaffold uses normalized parent key. Equivalence grouping is not activity aggregation.",
+    "limitations": "Scaffold grouping does not separate every analogue or every equivalent molecular form. Measure remaining similarity; grouping normalization warnings are retained."
+  },
+  "primary_split": {
+    "type": "scaffold connected groups",
+    "target_test_fraction": 0.2,
+    "input_order": "canonical isomeric SMILES ascending",
+    "seed": 42,
+    "regression": "eligible groups only; force all historical groups to training. GroupShuffleSplit test_size=(0.2*N)/N_eligible, seeds42..51; first meeting predeclared count/fraction/group/nonconstant-y gates. No performance-based resplit.",
+    "classification": "Canonical SMILES ascending, original group_id; StratifiedGroupKFold5(shuffle=True,random_state=42); inspect folds0..4 in order and select first meeting all original count/fraction/class/disjointness gates, largest test group fraction<=0.25, and5-fold training-only stratified-group CV with each class>=10 in every fit/validation part. No seed change, group splitting or compound removal.",
+    "02A_status": "preliminary feasibility membership only; not final03A split",
+    "03A": "Before any fit, reproduce the same frozen input/order/algorithm; persist official memberships+SHA256. Refuse a result differing from02A feasibility without a documented pre-fit amendment and author approval. Seal test response and expose only training to selection.",
+    "holdout": "internal same-source holdout, not external validation",
+    "open_test": "once after model, hyperparameters, representation, threshold and all training-derived rules locked; report selected winner and prespecified Dummy only; no iterative changes from test."
+  },
+  "random_comparison": {
+    "purpose": "educational optimistic comparison, not primary model selection",
+    "fraction": 0.2,
+    "seed": 42,
+    "equivalence_keys_indivisible": true,
+    "scaffold_constraint": false,
+    "historical_CYP_groups_test_eligible": false,
+    "regression": "GroupShuffleSplit by equivalence, same count/fraction gates and seed sequence42..51",
+    "classification": "StratifiedGroupKFold5 by equivalence, first valid fold with same class/count gates",
+    "selection_scope": "its own training only; label as separate exploratory experiment and do not choose primary model from random holdout."
+  },
+  "CV": {
+    "primary": "GroupKFold5 regression; StratifiedGroupKFold5 shuffle=True seed42 classification, within primary training only",
+    "fallback": "3 folds only if5 cannot meet predeclared group/class/count/variance gates before fit; otherwise stop. Current two datasets support5.",
+    "tuning": "fixed finite grid; no test information in imputation, scaling, filtering, class weights, calibration or any resampling",
+    "resampling": "none in primary analysis; class_weight is fixed candidate choice, computed inside each training fold",
+    "nested_CV": "not primary; require separate pre-fit amendment if used",
+    "selection_regression": "minimum unweighted mean CV-fold MAE",
+    "selection_classification": "maximum unweighted mean CV-fold Average Precision",
+    "tie_absolute_tolerance": 0.0001,
+    "tie_rule": "simpler model order below, then6-descriptor representation before2048-bit fingerprint, then lexicographically sorted canonical parameter JSON",
+    "selection_variability": "report every fold and mean/std, including failures; never use test to select successful variants"
+  },
+  "features": {
+    "Morgan": {
+      "radius": 2,
+      "bits": 2048,
+      "includeChirality": true,
+      "binary": true,
+      "RDKit_API": "rdFingerprintGenerator.GetMorganGenerator"
+    },
+    "descriptors": [
+      "MolWt",
+      "MolLogP",
+      "TPSA",
+      "NumHDonors",
+      "NumHAcceptors",
+      "NumRotatableBonds"
+    ],
+    "representations": [
+      "six_descriptors",
+      "Morgan2048"
+    ],
+    "combined_representation": false,
+    "invalid_or_nonfinite": "stop feature gate before splitting/training; no global fitted imputation",
+    "scaling": "StandardScaler inside Pipeline for Ridge/SVR/Logistic, centered for6 descriptors and with_mean=False forMorgan. Tree/Dummy no scaling. No feature selection/PCA in primary analysis."
+  },
+  "regression_models": {
+    "tie_order": [
+      "DummyRegressor",
+      "Ridge",
+      "RandomForestRegressor",
+      "SVR"
+    ],
+    "DummyRegressor": {
+      "strategy": "mean",
+      "one_baseline": true
+    },
+    "Ridge": {
+      "alpha": [
+        0.1,
+        1,
+        10
+      ],
+      "solver": "lsqr",
+      "tol": 0.0001
+    },
+    "RandomForestRegressor": {
+      "n_estimators": 200,
+      "max_depth": [
+        null,
+        12
+      ],
+      "min_samples_leaf": [
+        1,
+        3
+      ],
+      "max_features": 1.0,
+      "random_state": 42,
+      "n_jobs": 2
+    },
+    "SVR": {
+      "kernel": "rbf",
+      "C": [
+        1,
+        10
+      ],
+      "epsilon": [
+        0.1,
+        0.2
+      ],
+      "gamma": "scale",
+      "cache_size_MB": 256
+    },
+    "views_for_non_dummy": "both fixed feature representations",
+    "total_candidates": 23
+  },
+  "classification_models": {
+    "tie_order": [
+      "DummyClassifier",
+      "LogisticRegression",
+      "RandomForestClassifier"
+    ],
+    "DummyClassifier": {
+      "strategy": "prior",
+      "one_baseline": true
+    },
+    "LogisticRegression": {
+      "C": [
+        0.1,
+        1,
+        10
+      ],
+      "class_weight": [
+        null,
+        "balanced"
+      ],
+      "solver": "lbfgs",
+      "max_iter": 3000,
+      "tol": 0.0001,
+      "random_state": 42
+    },
+    "RandomForestClassifier": {
+      "n_estimators": 200,
+      "max_depth": [
+        null,
+        12
+      ],
+      "min_samples_leaf": [
+        1,
+        3
+      ],
+      "max_features": "sqrt",
+      "class_weight": "balanced",
+      "random_state": 42,
+      "n_jobs": 2
+    },
+    "SVC": "NOT_PLANNED in primary analysis; optional only through a separate pre-test amendment with compute justification",
+    "views_for_non_dummy": "both fixed feature representations",
+    "total_candidates": 21
+  },
+  "compute": {
+    "CPU_only": true,
+    "threads": 2,
+    "RAM_GiB": 4,
+    "stage_wall_seconds": 1800,
+    "each_stage": "one candidate CV or one Y-permutation or one diagnostic; persist elapsed/CPU/peakRSS/exit code",
+    "timeout": "prespecified failure, preserve partial results; no silent grid shrink or move to GPU. If selection is incomplete, do not open holdout.",
+    "seeds": 42
+  },
+  "evaluation": {
+    "regression": [
+      "MAE",
+      "RMSE",
+      "R2"
+    ],
+    "R2": "1 - SSE / sum((y_eval - mean(y_eval))^2); undefined for constant y",
+    "CV_Q2": "1 - sum_i(y_i - yhat_OOF_i)^2 / sum_i(y_i - mean(y_train_fold_i))^2; this explicit fold-training-mean variant, not an unspecified Q2",
+    "classification": [
+      "average_precision",
+      "ROC_AUC",
+      "MCC",
+      "balanced_accuracy",
+      "precision",
+      "recall",
+      "F1",
+      "confusion_matrix",
+      "prevalence",
+      "Brier_score"
+    ],
+    "average_precision": "sum over score thresholds of (recall_increment * precision), sklearn.average_precision_score; not trapezoidal PR area",
+    "class_threshold": 0.5,
+    "threshold_tuning": false,
+    "positive_class": "depositor inhibitory outcome1",
+    "undefined": "record null with reason (single-class fold or zero denominator); do not replace by fabricated perfect values",
+    "model_quality_acceptance": "no required high R2 or AP for methodological execution; report negative/weak results"
+  },
+  "Y_randomization": {
+    "planned_permutations": 20,
+    "scope": "training only, fixed groups and CV folds; never permute or inspect held-out labels",
+    "permutation": "numpy default_rng(42); each iteration independently shuffles structure-level training labels, preserving classification prevalence",
+    "procedure": "rerun entire fixed candidate-selection workflow for each permutation and record best CV score; compare true workflow CV score descriptively. Persist all permutations/seeds.",
+    "exchangeability": "row-level exchangeability may fail with scaffold-dependent data; this is a chance-correlation diagnostic, not a calibrated formal p-value or proof. No incompatible unequal-size whole-group block permutation is claimed."
+  },
+  "AD": {
+    "metric": "maximum Morgan Tanimoto to training, exact blockwise calculation",
+    "threshold": "5th percentile of training nearest-neighbour similarity after excluding same connected scaffold group; training-only, no test-derived adjustment",
+    "test": "report coverage, max similarity, within/outside AD metrics AND full-test metrics; never discard out-of-domain rows from headline results",
+    "empty_reference": "undefined with reason; stop threshold computation if no cross-group training neighbours"
+  },
+  "uncertainty": {
+    "bootstrap": "1000 draws of held-out scaffold groups with replacement, seed42; all compounds of a selected group travel together; percentile2.5/97.5 descriptive interval conditional on locked model",
+    "one_class_draws": "mark affected classification metrics invalid; report valid/invalid count from exactly1000 attempts, no redraw to hide invalid draws",
+    "regression_bands": "95th percentile absolute OOF training residual as a descriptive symmetric error band, not guaranteed distribution-free/conformal coverage under scaffold shift",
+    "calibration": "primary models keep raw predict_proba; report grouped-OOF reliability/Brier and heldout Brier. No test-fitted calibrator or clinical probability claim. A calibrated alternative requires a separate pre-test amendment with nested grouped training."
+  },
+  "interpretation": {
+    "Permutation_Importance": "on grouped training validation only, mean CV selection metric drop,5 repeats seed42; account for correlated features. Mapping Morgan bits includes collisions; no causal or unique-substructure claim.",
+    "SHAP": "only if selected RF needs local/global explanation; at most100 training-background and200 training-validation compounds seed42,2CPU threads; record exact package/version before use. If unavailable/budget exceeded mark NOT_RUN; not required for data acceptance. No holdout-guided explanation selection.",
+    "mechanism": "discuss plausibility against assay biology with limitations, never infer causality from attribution"
+  },
+  "reproducibility": {
+    "save": [
+      "raw response bytes",
+      "source versions/rights",
+      "QC and exclusions",
+      "all lineage and duplicate conflicts",
+      "canonical structures and keys",
+      "frozen configuration and feature order",
+      "official03A split and CV IDs",
+      "all candidate CV results/failures",
+      "locked predictions and residuals",
+      "resources and versions",
+      "SHA256 and archive CRC"
+    ],
+    "future_check": "one targeted rerun of selected pipeline in fresh environment, with identical memberships/predictions within numerical tolerance; independent external validation remains separate",
+    "prediction_tolerance": "absolute1e-8 under same versions; disclose rather than hide deviations"
+  },
+  "OECD": {
+    "reference": "https://www.oecd.org/en/publications/q-sar-assessment-framework-guidance-for-the-regulatory-assessment-of-quantitative-structure-activity-relationship-models-and-predictions-second-edition_bbdac345-en.html",
+    "edition": "Second Edition2024; DOI10.1787/bbdac345-en",
+    "principles": {
+      "defined_endpoint": "separate same-assay pAC50 and hERG depositor labels; document experimental scope and annotation limitations",
+      "unambiguous_algorithm": "frozen transformations, feature parameters, grids, seeds and code",
+      "applicability_domain": "training-only similarity definition and coverage",
+      "fit_robustness_predictivity": "future group CV, untouched holdout, permutation diagnostic, uncertainty and negative results",
+      "mechanistic_interpretation_if_possible": "assay-grounded explanation with noncausal limitations"
+    },
+    "claim": "design follows principles, no OECD certification or regulatory/clinical validity claimed"
+  },
+  "current_execution_status": {
+    "data_audit": "COMPLETED",
+    "split_feasibility": "COMPLETED",
+    "all_models": "NOT_RUN",
+    "model_metrics": "NOT_RUN",
+    "Y_randomization": "NOT_RUN",
+    "AD": "NOT_RUN",
+    "interpretation": "NOT_RUN",
+    "uncertainty": "NOT_RUN"
+  },
+  "03A_authorized_amendment": {
+    "status": "AUTHOR_APPROVED_BEFORE_TRAINING",
+    "frozen_utc": "2026-12-03T14:12:33.557620+00:00",
+    "parent_protocol_sha256": "06c9f3cc33e2debd6b87482a9d844a53982aa26c2838e2c179d40298c9911fd5",
+    "scientific_changed_path": "primary_split.classification",
+    "only_scientific_change": "hERG holdout largest group fraction<=0.25 and first passing fixed-seed fold with five-fold CV feasibility",
+    "original_gates_unchanged": true,
+    "classification_selection_metric_unchanged": "maximum unweighted mean CV fold Average Precision",
+    "large_CV_group": "retain entire group and every CV fold; report mean unweighted per protocol and pooled OOF as diagnostic in03B; do not change selection metric",
+    "CYP_membership": "must reproduce02A exactly; all1500 historical rows/components and acyclic policy enforced",
+    "test_sealing": "separate restricted test-label file, procedural rather than absolute security; EDA reads training inputs only",
+    "random_comparison_timing": "deferred until primary selection and heldout evaluation locked",
+    "03A_training": "PROHIBITED including Dummy",
+    "03A_models_fitted": 0,
+    "03B_status": "NOT_STARTED"
+  }
+}

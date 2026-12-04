@@ -9,3 +9,7 @@
 - المراجعة الحالية خاصة: قبل تغيير الرؤية إلى Public يلزم اعتماد قائمة الموارد النهائية وحقوق الرسوم والمادة التعليمية، وفحص الوصول غير المصادق عليه. تغيير الرؤية بيد المؤلف وحده.
 
 Sources: https://www.ncbi.nlm.nih.gov/home/about/policies/ ; https://pubchem.ncbi.nlm.nih.gov/sources ; https://pubchem.ncbi.nlm.nih.gov/bioassay/1645841 ; https://pubchem.ncbi.nlm.nih.gov/bioassay/588834 ; https://www.bindingdb.org/rwd/bind/info.jsp ; https://doi.org/10.1093/nar/gkae1075 ; https://chembl.gitbook.io/chembl-interface-documentation/frequently-asked-questions/general-questions
+
+## 07A-R2 — قرار نطاق الإتاحة
+
+أُضيفت شيفرة استرجاع من المصادر الرسمية، وشيفرة تمرين ببيانات فعلية، وإعدادات البروتوكول وبصمات تحقق ومقاييس إجمالية، لا جداول النشاط أو البنى أو التسميات أو التنبؤات الفردية. لا تشمل MIT ملفات بيانات المودعين أو الموارد غير البرمجية. مصدر القياسات: NCGC/NCATS/NIH، AID1645841 v1 rev1؛ وNCGC/NIEHS/NTP، AID588834 v2 rev1. السياسة الحكومية المذكورة أساس قوي لاستخدام نتائج القياس مع الإسناد، لكنها لا تثبت ترخيصًا شاملًا لبقية مكونات CSV (بما فيها مكونات الطرف الثالث). لذا يُحصر نشر البيانات في الروابط إلى المصدر، ولا توزع اللقطات أو نتائج التنبؤ الفردية. لم يمنح المؤلف CC BY للمادة غير البرمجية. لا تغيير عام للرؤية، ولا يقال إن الحقوق قد حُسمت لكل مادة؛ يبقى تقرير مراجعة الرسوم وحقوق الإتاحة العامة مطلوبًا قبل النشر. راجع سياسة NCBI وروابط الاختبارين أعلاه وسياسة PUG REST: https://pubchem.ncbi.nlm.nih.gov/docs/pug-rest-tutorial .

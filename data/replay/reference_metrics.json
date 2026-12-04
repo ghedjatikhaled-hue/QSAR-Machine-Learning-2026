@@ -1,0 +1,79 @@
+{
+  "regression": {
+    "winner": "reg_15",
+    "metrics": {
+      "reg_15": {
+        "MAE": 0.31303450637808017,
+        "RMSE": 0.4308774554416364,
+        "R2": 0.21222853872657865,
+        "undefined_reasons": {}
+      },
+      "reg_01": {
+        "MAE": 0.3698741116605148,
+        "RMSE": 0.4857760710185309,
+        "R2": -0.0013016613593364035,
+        "undefined_reasons": {}
+      }
+    }
+  },
+  "classification": {
+    "winner": "cla_15",
+    "metrics": {
+      "cla_15": {
+        "AP": 0.6144427267290504,
+        "ROC_AUC": 0.8947044135292019,
+        "MCC": 0.4905251779952443,
+        "balanced_accuracy": 0.8078931154133022,
+        "precision": 0.422680412371134,
+        "recall": 0.7192982456140351,
+        "F1": 0.5324675324675324,
+        "prevalence": 0.09531772575250837,
+        "Brier": 0.09088629380078532,
+        "TN": 485,
+        "FP": 56,
+        "FN": 16,
+        "TP": 41,
+        "confusion_matrix": [
+          [
+            485,
+            56
+          ],
+          [
+            16,
+            41
+          ]
+        ],
+        "undefined_reasons": {}
+      },
+      "cla_01": {
+        "AP": 0.09531772575250837,
+        "ROC_AUC": 0.5,
+        "MCC": null,
+        "balanced_accuracy": 0.5,
+        "precision": null,
+        "recall": 0.0,
+        "F1": 0.0,
+        "prevalence": 0.09531772575250837,
+        "Brier": 0.08623680308296744,
+        "TN": 541,
+        "FP": 0,
+        "FN": 57,
+        "TP": 0,
+        "confusion_matrix": [
+          [
+            541,
+            0
+          ],
+          [
+            57,
+            0
+          ]
+        ],
+        "undefined_reasons": {
+          "precision": "zero denominator",
+          "MCC": "zero denominator"
+        }
+      }
+    }
+  }
+}

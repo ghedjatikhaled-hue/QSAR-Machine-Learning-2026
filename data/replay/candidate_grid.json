@@ -1,0 +1,590 @@
+[
+  {
+    "candidate_id": "reg_01",
+    "task": "regression",
+    "model": "DummyRegressor",
+    "representation": "baseline",
+    "params": {
+      "strategy": "mean"
+    }
+  },
+  {
+    "candidate_id": "reg_02",
+    "task": "regression",
+    "model": "Ridge",
+    "representation": "six_descriptors",
+    "params": {
+      "alpha": 0.1,
+      "solver": "lsqr",
+      "tol": 0.0001
+    }
+  },
+  {
+    "candidate_id": "reg_03",
+    "task": "regression",
+    "model": "Ridge",
+    "representation": "six_descriptors",
+    "params": {
+      "alpha": 1,
+      "solver": "lsqr",
+      "tol": 0.0001
+    }
+  },
+  {
+    "candidate_id": "reg_04",
+    "task": "regression",
+    "model": "Ridge",
+    "representation": "six_descriptors",
+    "params": {
+      "alpha": 10,
+      "solver": "lsqr",
+      "tol": 0.0001
+    }
+  },
+  {
+    "candidate_id": "reg_05",
+    "task": "regression",
+    "model": "Ridge",
+    "representation": "Morgan2048",
+    "params": {
+      "alpha": 0.1,
+      "solver": "lsqr",
+      "tol": 0.0001
+    }
+  },
+  {
+    "candidate_id": "reg_06",
+    "task": "regression",
+    "model": "Ridge",
+    "representation": "Morgan2048",
+    "params": {
+      "alpha": 1,
+      "solver": "lsqr",
+      "tol": 0.0001
+    }
+  },
+  {
+    "candidate_id": "reg_07",
+    "task": "regression",
+    "model": "Ridge",
+    "representation": "Morgan2048",
+    "params": {
+      "alpha": 10,
+      "solver": "lsqr",
+      "tol": 0.0001
+    }
+  },
+  {
+    "candidate_id": "reg_08",
+    "task": "regression",
+    "model": "RandomForestRegressor",
+    "representation": "six_descriptors",
+    "params": {
+      "max_depth": null,
+      "max_features": 1.0,
+      "min_samples_leaf": 1,
+      "n_estimators": 200,
+      "n_jobs": 2,
+      "random_state": 42
+    }
+  },
+  {
+    "candidate_id": "reg_09",
+    "task": "regression",
+    "model": "RandomForestRegressor",
+    "representation": "six_descriptors",
+    "params": {
+      "max_depth": null,
+      "max_features": 1.0,
+      "min_samples_leaf": 3,
+      "n_estimators": 200,
+      "n_jobs": 2,
+      "random_state": 42
+    }
+  },
+  {
+    "candidate_id": "reg_10",
+    "task": "regression",
+    "model": "RandomForestRegressor",
+    "representation": "six_descriptors",
+    "params": {
+      "max_depth": 12,
+      "max_features": 1.0,
+      "min_samples_leaf": 1,
+      "n_estimators": 200,
+      "n_jobs": 2,
+      "random_state": 42
+    }
+  },
+  {
+    "candidate_id": "reg_11",
+    "task": "regression",
+    "model": "RandomForestRegressor",
+    "representation": "six_descriptors",
+    "params": {
+      "max_depth": 12,
+      "max_features": 1.0,
+      "min_samples_leaf": 3,
+      "n_estimators": 200,
+      "n_jobs": 2,
+      "random_state": 42
+    }
+  },
+  {
+    "candidate_id": "reg_12",
+    "task": "regression",
+    "model": "RandomForestRegressor",
+    "representation": "Morgan2048",
+    "params": {
+      "max_depth": null,
+      "max_features": 1.0,
+      "min_samples_leaf": 1,
+      "n_estimators": 200,
+      "n_jobs": 2,
+      "random_state": 42
+    }
+  },
+  {
+    "candidate_id": "reg_13",
+    "task": "regression",
+    "model": "RandomForestRegressor",
+    "representation": "Morgan2048",
+    "params": {
+      "max_depth": null,
+      "max_features": 1.0,
+      "min_samples_leaf": 3,
+      "n_estimators": 200,
+      "n_jobs": 2,
+      "random_state": 42
+    }
+  },
+  {
+    "candidate_id": "reg_14",
+    "task": "regression",
+    "model": "RandomForestRegressor",
+    "representation": "Morgan2048",
+    "params": {
+      "max_depth": 12,
+      "max_features": 1.0,
+      "min_samples_leaf": 1,
+      "n_estimators": 200,
+      "n_jobs": 2,
+      "random_state": 42
+    }
+  },
+  {
+    "candidate_id": "reg_15",
+    "task": "regression",
+    "model": "RandomForestRegressor",
+    "representation": "Morgan2048",
+    "params": {
+      "max_depth": 12,
+      "max_features": 1.0,
+      "min_samples_leaf": 3,
+      "n_estimators": 200,
+      "n_jobs": 2,
+      "random_state": 42
+    }
+  },
+  {
+    "candidate_id": "reg_16",
+    "task": "regression",
+    "model": "SVR",
+    "representation": "six_descriptors",
+    "params": {
+      "C": 1,
+      "cache_size": 256,
+      "epsilon": 0.1,
+      "gamma": "scale",
+      "kernel": "rbf"
+    }
+  },
+  {
+    "candidate_id": "reg_17",
+    "task": "regression",
+    "model": "SVR",
+    "representation": "six_descriptors",
+    "params": {
+      "C": 1,
+      "cache_size": 256,
+      "epsilon": 0.2,
+      "gamma": "scale",
+      "kernel": "rbf"
+    }
+  },
+  {
+    "candidate_id": "reg_18",
+    "task": "regression",
+    "model": "SVR",
+    "representation": "six_descriptors",
+    "params": {
+      "C": 10,
+      "cache_size": 256,
+      "epsilon": 0.1,
+      "gamma": "scale",
+      "kernel": "rbf"
+    }
+  },
+  {
+    "candidate_id": "reg_19",
+    "task": "regression",
+    "model": "SVR",
+    "representation": "six_descriptors",
+    "params": {
+      "C": 10,
+      "cache_size": 256,
+      "epsilon": 0.2,
+      "gamma": "scale",
+      "kernel": "rbf"
+    }
+  },
+  {
+    "candidate_id": "reg_20",
+    "task": "regression",
+    "model": "SVR",
+    "representation": "Morgan2048",
+    "params": {
+      "C": 1,
+      "cache_size": 256,
+      "epsilon": 0.1,
+      "gamma": "scale",
+      "kernel": "rbf"
+    }
+  },
+  {
+    "candidate_id": "reg_21",
+    "task": "regression",
+    "model": "SVR",
+    "representation": "Morgan2048",
+    "params": {
+      "C": 1,
+      "cache_size": 256,
+      "epsilon": 0.2,
+      "gamma": "scale",
+      "kernel": "rbf"
+    }
+  },
+  {
+    "candidate_id": "reg_22",
+    "task": "regression",
+    "model": "SVR",
+    "representation": "Morgan2048",
+    "params": {
+      "C": 10,
+      "cache_size": 256,
+      "epsilon": 0.1,
+      "gamma": "scale",
+      "kernel": "rbf"
+    }
+  },
+  {
+    "candidate_id": "reg_23",
+    "task": "regression",
+    "model": "SVR",
+    "representation": "Morgan2048",
+    "params": {
+      "C": 10,
+      "cache_size": 256,
+      "epsilon": 0.2,
+      "gamma": "scale",
+      "kernel": "rbf"
+    }
+  },
+  {
+    "candidate_id": "cla_01",
+    "task": "classification",
+    "model": "DummyClassifier",
+    "representation": "baseline",
+    "params": {
+      "strategy": "prior"
+    }
+  },
+  {
+    "candidate_id": "cla_02",
+    "task": "classification",
+    "model": "LogisticRegression",
+    "representation": "six_descriptors",
+    "params": {
+      "C": 0.1,
+      "class_weight": null,
+      "max_iter": 3000,
+      "random_state": 42,
+      "solver": "lbfgs",
+      "tol": 0.0001
+    }
+  },
+  {
+    "candidate_id": "cla_03",
+    "task": "classification",
+    "model": "LogisticRegression",
+    "representation": "six_descriptors",
+    "params": {
+      "C": 0.1,
+      "class_weight": "balanced",
+      "max_iter": 3000,
+      "random_state": 42,
+      "solver": "lbfgs",
+      "tol": 0.0001
+    }
+  },
+  {
+    "candidate_id": "cla_04",
+    "task": "classification",
+    "model": "LogisticRegression",
+    "representation": "six_descriptors",
+    "params": {
+      "C": 1,
+      "class_weight": null,
+      "max_iter": 3000,
+      "random_state": 42,
+      "solver": "lbfgs",
+      "tol": 0.0001
+    }
+  },
+  {
+    "candidate_id": "cla_05",
+    "task": "classification",
+    "model": "LogisticRegression",
+    "representation": "six_descriptors",
+    "params": {
+      "C": 1,
+      "class_weight": "balanced",
+      "max_iter": 3000,
+      "random_state": 42,
+      "solver": "lbfgs",
+      "tol": 0.0001
+    }
+  },
+  {
+    "candidate_id": "cla_06",
+    "task": "classification",
+    "model": "LogisticRegression",
+    "representation": "six_descriptors",
+    "params": {
+      "C": 10,
+      "class_weight": null,
+      "max_iter": 3000,
+      "random_state": 42,
+      "solver": "lbfgs",
+      "tol": 0.0001
+    }
+  },
+  {
+    "candidate_id": "cla_07",
+    "task": "classification",
+    "model": "LogisticRegression",
+    "representation": "six_descriptors",
+    "params": {
+      "C": 10,
+      "class_weight": "balanced",
+      "max_iter": 3000,
+      "random_state": 42,
+      "solver": "lbfgs",
+      "tol": 0.0001
+    }
+  },
+  {
+    "candidate_id": "cla_08",
+    "task": "classification",
+    "model": "LogisticRegression",
+    "representation": "Morgan2048",
+    "params": {
+      "C": 0.1,
+      "class_weight": null,
+      "max_iter": 3000,
+      "random_state": 42,
+      "solver": "lbfgs",
+      "tol": 0.0001
+    }
+  },
+  {
+    "candidate_id": "cla_09",
+    "task": "classification",
+    "model": "LogisticRegression",
+    "representation": "Morgan2048",
+    "params": {
+      "C": 0.1,
+      "class_weight": "balanced",
+      "max_iter": 3000,
+      "random_state": 42,
+      "solver": "lbfgs",
+      "tol": 0.0001
+    }
+  },
+  {
+    "candidate_id": "cla_10",
+    "task": "classification",
+    "model": "LogisticRegression",
+    "representation": "Morgan2048",
+    "params": {
+      "C": 1,
+      "class_weight": null,
+      "max_iter": 3000,
+      "random_state": 42,
+      "solver": "lbfgs",
+      "tol": 0.0001
+    }
+  },
+  {
+    "candidate_id": "cla_11",
+    "task": "classification",
+    "model": "LogisticRegression",
+    "representation": "Morgan2048",
+    "params": {
+      "C": 1,
+      "class_weight": "balanced",
+      "max_iter": 3000,
+      "random_state": 42,
+      "solver": "lbfgs",
+      "tol": 0.0001
+    }
+  },
+  {
+    "candidate_id": "cla_12",
+    "task": "classification",
+    "model": "LogisticRegression",
+    "representation": "Morgan2048",
+    "params": {
+      "C": 10,
+      "class_weight": null,
+      "max_iter": 3000,
+      "random_state": 42,
+      "solver": "lbfgs",
+      "tol": 0.0001
+    }
+  },
+  {
+    "candidate_id": "cla_13",
+    "task": "classification",
+    "model": "LogisticRegression",
+    "representation": "Morgan2048",
+    "params": {
+      "C": 10,
+      "class_weight": "balanced",
+      "max_iter": 3000,
+      "random_state": 42,
+      "solver": "lbfgs",
+      "tol": 0.0001
+    }
+  },
+  {
+    "candidate_id": "cla_14",
+    "task": "classification",
+    "model": "RandomForestClassifier",
+    "representation": "six_descriptors",
+    "params": {
+      "class_weight": "balanced",
+      "max_depth": null,
+      "max_features": "sqrt",
+      "min_samples_leaf": 1,
+      "n_estimators": 200,
+      "n_jobs": 2,
+      "random_state": 42
+    }
+  },
+  {
+    "candidate_id": "cla_15",
+    "task": "classification",
+    "model": "RandomForestClassifier",
+    "representation": "six_descriptors",
+    "params": {
+      "class_weight": "balanced",
+      "max_depth": null,
+      "max_features": "sqrt",
+      "min_samples_leaf": 3,
+      "n_estimators": 200,
+      "n_jobs": 2,
+      "random_state": 42
+    }
+  },
+  {
+    "candidate_id": "cla_16",
+    "task": "classification",
+    "model": "RandomForestClassifier",
+    "representation": "six_descriptors",
+    "params": {
+      "class_weight": "balanced",
+      "max_depth": 12,
+      "max_features": "sqrt",
+      "min_samples_leaf": 1,
+      "n_estimators": 200,
+      "n_jobs": 2,
+      "random_state": 42
+    }
+  },
+  {
+    "candidate_id": "cla_17",
+    "task": "classification",
+    "model": "RandomForestClassifier",
+    "representation": "six_descriptors",
+    "params": {
+      "class_weight": "balanced",
+      "max_depth": 12,
+      "max_features": "sqrt",
+      "min_samples_leaf": 3,
+      "n_estimators": 200,
+      "n_jobs": 2,
+      "random_state": 42
+    }
+  },
+  {
+    "candidate_id": "cla_18",
+    "task": "classification",
+    "model": "RandomForestClassifier",
+    "representation": "Morgan2048",
+    "params": {
+      "class_weight": "balanced",
+      "max_depth": null,
+      "max_features": "sqrt",
+      "min_samples_leaf": 1,
+      "n_estimators": 200,
+      "n_jobs": 2,
+      "random_state": 42
+    }
+  },
+  {
+    "candidate_id": "cla_19",
+    "task": "classification",
+    "model": "RandomForestClassifier",
+    "representation": "Morgan2048",
+    "params": {
+      "class_weight": "balanced",
+      "max_depth": null,
+      "max_features": "sqrt",
+      "min_samples_leaf": 3,
+      "n_estimators": 200,
+      "n_jobs": 2,
+      "random_state": 42
+    }
+  },
+  {
+    "candidate_id": "cla_20",
+    "task": "classification",
+    "model": "RandomForestClassifier",
+    "representation": "Morgan2048",
+    "params": {
+      "class_weight": "balanced",
+      "max_depth": 12,
+      "max_features": "sqrt",
+      "min_samples_leaf": 1,
+      "n_estimators": 200,
+      "n_jobs": 2,
+      "random_state": 42
+    }
+  },
+  {
+    "candidate_id": "cla_21",
+    "task": "classification",
+    "model": "RandomForestClassifier",
+    "representation": "Morgan2048",
+    "params": {
+      "class_weight": "balanced",
+      "max_depth": 12,
+      "max_features": "sqrt",
+      "min_samples_leaf": 3,
+      "n_estimators": 200,
+      "n_jobs": 2,
+      "random_state": 42
+    }
+  }
+]

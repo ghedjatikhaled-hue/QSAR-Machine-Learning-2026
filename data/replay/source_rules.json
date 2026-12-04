@@ -1,0 +1,106 @@
+{
+  "status": "FROZEN_BEFORE_ACTIVITY_RETRIEVAL",
+  "utc": "2026-12-02T19:04:47.054172+00:00",
+  "seed": 42,
+  "models_fitted": 0,
+  "limits": {
+    "records_per_candidate": 20000,
+    "all_download_bytes": 200000000,
+    "RAM_GiB": 4,
+    "threads": 2,
+    "stage_wall_seconds": 1800
+  },
+  "common": {
+    "structure": "RDKit sanitize, preserve original and canonical isomeric SMILES; reject multicomponent, invalid or no-heavy-atom structures; no salt/tautomer/charge alteration of training structure",
+    "duplicate_regression": "median pActivity if full homogeneous measurement range<=1, otherwise reject entire structure group",
+    "duplicate_classification": "consensus binary labels, otherwise reject entire structure group",
+    "grouping": "connected union of original/normalized nonisomeric Murcko scaffold plus normalized equivalence key; empty scaffold uses normalized acyclic parent key; no activity-dependent grouping",
+    "class_qc_stage_field": "Compound QC is a data-stage annotation, not automatically chemical purity. Preserve it; reject explicit fail/error/invalid annotation, not qHTS or verification labels."
+  },
+  "candidates": {
+    "1645841": {
+      "aid": 1645841,
+      "source": {
+        "db": {
+          "name": "NCGC",
+          "source_id": {
+            "str": "CYP3A4437"
+          }
+        }
+      },
+      "aid_version": 1,
+      "revision": 1,
+      "target": [
+        {
+          "name": "",
+          "mol_id": {
+            "protein_accession": "ABI96208.1"
+          }
+        }
+      ],
+      "description_sha256": "0567e509f11da3c51574c4a2154a2b225cdd802f2cc81c0cb28eb321ac5bcd8d",
+      "frame_count": 5242,
+      "selected_count": 5242,
+      "sampling": "complete SID census",
+      "rows_max": 20000,
+      "task": "regression",
+      "endpoint": "AC50",
+      "source_units": "uM; unit enum5 and dose headers crosschecked",
+      "repeats": "all populated replicates1..5 in1645841; one reported record in884; no choosing best replicate",
+      "qc": {
+        "phenotype": "Inhibitor",
+        "curve_class": [
+          -1.1,
+          -1.2
+        ],
+        "abs_efficacy_min": 65,
+        "Fit_R2_min": 0.9,
+        "finite_positive_potency": true,
+        "within_actually_observed_dose_range": true,
+        "logAC50_consistency_tolerance": 0.02,
+        "analysis_comment": "empty only",
+        "if_any_populated_replicate_fails": "reject SID record, no replacing failed replicate",
+        "replicate_aggregation": "median pAC50 with full range<=1, otherwise reject SID"
+      },
+      "historical_exclusion": "For expanded1645841, union current with grouping keys of all1500 historical source structures, not just241 cleaned; any connected group touching historical keys is DEVELOPMENT_ONLY, never eligible for new confirmatory test. All acyclic groups excluded from confirmatory test because R1 pooled acyclic scaffolds."
+    },
+    "588834": {
+      "aid": 588834,
+      "source": {
+        "db": {
+          "name": "NCGC",
+          "source_id": {
+            "str": "HERG01"
+          }
+        }
+      },
+      "aid_version": 2,
+      "revision": 1,
+      "target": [
+        {
+          "name": "",
+          "mol_id": {
+            "protein_accession": "NP_001191727.1"
+          }
+        }
+      ],
+      "description_sha256": "6f16a2b887dc11d96a747dc14f9635a984ab0b7e71dfadcf834829049451ac9e",
+      "frame_count": 5381,
+      "selected_count": 5381,
+      "sampling": "complete SID census",
+      "rows_max": 20000,
+      "task": "classification",
+      "endpoint": "depositor inhibition label, not potency threshold",
+      "repeats": "same-AID duplicate SID/structure labels must agree",
+      "qc": {
+        "positive": "PUBCHEM_ACTIVITY_OUTCOME Active AND Phenotype Inhibitor",
+        "negative": "PUBCHEM_ACTIVITY_OUTCOME Inactive AND Phenotype Inactive",
+        "ambiguous": "exclude Inconclusive/Unspecified/missing/other phenotype or contradiction",
+        "analysis_comment": "empty only",
+        "curve_checks": "if supplied, active curve class must be negative; inactive class4; no imposed potency cutoff or manufactured inactive concentration",
+        "QC_failure": "reject explicit fail/error/invalid stage annotation"
+      },
+      "limitations": "FluxOR thallium flux in hERG BacMam U2OS cells, functional surrogate, not patch clamp and not clinical cardiotoxicity"
+    }
+  }
+}
