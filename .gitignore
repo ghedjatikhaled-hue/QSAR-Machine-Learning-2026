@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+runs/
+private_support/
+*.joblib
+*.pkl
+*.zip
+.env

@@ -1,0 +1,56 @@
+[
+  {
+    "stage": "01B_R1",
+    "archive": "QSAR_Batch_01B_R1.zip",
+    "sha256": "7d00d70e649b5ce462806d7edccbcb3f1edbcc3cb98eb7b4e01ef65369c894a1",
+    "bytes": 1113573,
+    "members": 103,
+    "manifest_checked": 102,
+    "crc": "PASS"
+  },
+  {
+    "stage": "02A",
+    "archive": "QSAR_Batch_02A.zip",
+    "sha256": "62f387bd2ee6fded4b22f1da2544f9a1d5f31a821c75486ea3ac726c29c6664d",
+    "bytes": 4527838,
+    "members": 148,
+    "manifest_checked": 147,
+    "crc": "PASS"
+  },
+  {
+    "stage": "03A",
+    "archive": "QSAR_Batch_03A.zip",
+    "sha256": "dedf28a442a433cd488068c6d27bdbbd4ac97e4abcc32fbb392a8e1595ca723b",
+    "bytes": 9039698,
+    "members": 131,
+    "manifest_checked": 130,
+    "crc": "PASS"
+  },
+  {
+    "stage": "03B",
+    "archive": "QSAR_Batch_03B.zip",
+    "sha256": "15fcb8ab326db3b1a8d068ab532638e5d7b4802f9182806aae5cdb056879889e",
+    "bytes": 24459189,
+    "members": 696,
+    "manifest_checked": 695,
+    "crc": "PASS"
+  },
+  {
+    "stage": "03C",
+    "archive": "QSAR_Batch_03C.zip",
+    "sha256": "65be441f9ab105d2b8800385daa68a1edb3f3f13a9d8e218f022a84c3fd8370e",
+    "bytes": 104214046,
+    "members": 6429,
+    "manifest_checked": 6428,
+    "crc": "PASS"
+  },
+  {
+    "stage": "04A",
+    "archive": "QSAR_Batch_04A.zip",
+    "sha256": "fc7708460e853bb29097c9b63a9b4c73c7fdd5643428f07cf4f5dd04b687a2cc",
+    "bytes": 55364888,
+    "members": 1702,
+    "manifest_checked": 1701,
+    "crc": "PASS"
+  }
+]
