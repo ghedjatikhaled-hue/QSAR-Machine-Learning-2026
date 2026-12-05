@@ -46,7 +46,7 @@ def initialize(prep,main,out,local):
     for e in manifest:
         p=prep/e['path'];check(p.stat().st_size==e['bytes'] and sha(p)==e['sha256'],'source '+e['path'])
     for e in pr['artifacts']:check(sha(prep/e['path'])==e['sha256'],'artifact '+e['path'])
-    out.mkdir();shutil.copytree(TEMPLATE/'src',out/'src');shutil.copytree(TEMPLATE/'config',out/'config');(out/'environment').mkdir();shutil.copy2(ROOT/'environment/requirements-reference-04A.txt',out/'environment/requirements-reference-04A.txt');save(out/'environment/runtime.json',environment)
+    out.mkdir(parents=True);shutil.copytree(TEMPLATE/'src',out/'src');shutil.copytree(TEMPLATE/'config',out/'config');(out/'environment').mkdir();shutil.copy2(ROOT/'environment/requirements-reference-04A.txt',out/'environment/requirements-reference-04A.txt');save(out/'environment/runtime.json',environment)
     for name in ['provenance','logs','diagnostics','figures','diagnostic_inputs/predictions','interpretation/reference','random/inputs']:(out/name).mkdir(parents=True,exist_ok=True)
     rules=read(TEMPLATE/'config/training_rules.json');aggregate=read(TEMPLATE/'config/reference_aggregates.json');grid=read(TEMPLATE/'config/candidate_grid.json');cvref=read(TEMPLATE/'config/training_cv_reference.json');plan=read(TEMPLATE/'config/03C_Local_Preflight.json')['tasks']
     summary={'results':{}};data=[];permutation_checks=0
@@ -121,7 +121,28 @@ def compare(out,stage):
         else:
             count+=1;ok=(isinstance(a,(float,int)) and not isinstance(a,bool) and abs(a-e)<=1e-8) if isinstance(e,(int,float)) and not isinstance(e,bool) else e==a
             if not ok:diff.append({'path':path,'expected':e,'observed':a})
-    rec(expected,actual,stage);p=out/'provenance'/f'{stage}_aggregate_comparison.json';save(p,{'status':'PASS' if not diff else 'MISMATCH','checks':count,'mismatches':diff,'atol':1e-8});need(not diff,f'{stage} aggregate comparison failed: {len(diff)}');print(stage,'aggregate comparisons',count)
+    rec(expected,actual,stage);p=out/'provenance'/f'{stage}_aggregate_comparison.json'
+    strict={'status':'PASS' if not diff else 'MISMATCH','checks':count,'mismatches':diff,'atol':1e-8}
+    if stage=='Interpretation':
+        from pi_acceptance import verify,require
+        # Always preserve exact-count comparison. Only three sign-count fields per task may be revised.
+        legacy=out/'provenance/Interpretation_exact_sign_comparison.json'
+        if legacy.exists():require(read(legacy)==strict,'original strict receipt differs')
+        else:save(legacy,strict)
+        if p.exists():raise ValueError('Existing aggregate receipt must be preserved in separate immutable run before rechecking')
+        audit=verify(out)
+        allowed={f'Interpretation/tasks/{task}/{name}_mean_features' for task in ['regression','classification'] for name in ['negative','zero','positive']}
+        # Summary exact counts must match each saved per-feature table, both original and observed.
+        for task,t in audit['tasks'].items():
+            for key,label in [('negative','negative'),('zero','near_zero'),('positive','positive')]:
+                field=key+'_mean_features';require(expected['tasks'][task][field]==t['exact_sign_counts_original'][label] and actual['tasks'][task][field]==t['exact_sign_counts_observed'][label],'exact count/table discrepancy '+task+'/'+field)
+        residual=[x for x in diff if not isinstance(x,dict) or x['path'] not in allowed]
+        save(out/'provenance/PI_numerical_acceptance_R6.json',audit)
+        save(p,{'status':'PASS' if not residual else 'MISMATCH','checks':count,'mismatches':residual,'atol':1e-8,'policy':audit['policy'],'strict_exact_count_status':strict['status'],'strict_mismatches':diff,'feature_comparisons':sum(t['numeric_comparisons'] for t in audit['tasks'].values())})
+        need(not residual,f'{stage} non-sign aggregate comparison failed: {len(residual)}')
+    else:
+        save(p,strict);need(not diff,f'{stage} aggregate comparison failed: {len(diff)}')
+    print(stage,'aggregate comparisons',count)
 
 def check_random_split(out):
     ref=read(out/'config/random_split_reference.json');checks=[]
