@@ -1,0 +1,18 @@
+{
+  "regression": {
+    "AD_threshold": {
+      "value": 0.2257837346660609
+    },
+    "descriptive_error_band": {
+      "value": 0.9437311789601975
+    }
+  },
+  "classification": {
+    "AD_threshold": {
+      "value": 0.24293785310734464
+    },
+    "classification_threshold": 0.5,
+    "threshold_operator": "greater_equal",
+    "score_mode": "raw predict_proba class1; no calibration"
+  }
+}

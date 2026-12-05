@@ -1,0 +1,27 @@
+{
+  "R3": {
+    "scope": "02A-03B",
+    "source_downloads": 54,
+    "source_bytes": 5431920,
+    "reference_pins": 24,
+    "python": "3.12.16",
+    "rdkit": "2026.09.3",
+    "fits": 224,
+    "checks": 564,
+    "max_abs_difference": 3.552713678800501e-15,
+    "full_03C": "NOT_RUN",
+    "archive_sha256": "be443cacf0384cac691b02e6f703a03cefa9d02605b156101eaa6eeb794d5f1e"
+  },
+  "R4": {
+    "bridge_checks": 538,
+    "permutation_plan_checks": 40,
+    "no_fit_independent_checks": 39255,
+    "AD_aggregate_checks": 190,
+    "uncertainty_aggregate_checks": 278,
+    "random_split_checks": 4,
+    "random_split_matches": 3,
+    "historical_advanced_new_fits": 0,
+    "public_release": "HOLD_PRIVATE",
+    "rights": "MIT code; author original educational materials and figures free access with rights reserved; no third-party raw or individual derivative files"
+  }
+}

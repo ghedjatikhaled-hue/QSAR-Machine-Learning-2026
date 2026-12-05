@@ -1,0 +1,20 @@
+{
+  "frozen_utc": "2026-12-03T16:23:44.946300+00:00",
+  "baseline_input": "single constant zero column; Dummy strategy unchanged",
+  "threshold": 0.5,
+  "classification_positive_rule": "score>=0.5",
+  "probability_column": "lookup integer class1 in estimator.classes_",
+  "metric_undefined": "null with explicit reason for zero denominators; secondary undefined does not invalidate finite primary metric",
+  "CV_aggregation": "unweighted fold means; descriptive std ddof0; valid value count per metric; pooled OOF additional diagnostic only",
+  "tie_tolerance": 0.0001,
+  "cache_size_MB_conversion": "SVR cache_size=256, as generated grid",
+  "max_features_regression_type": "float1.0, not integer1",
+  "convergence_warning": "fatal candidate failure, no holdout opening",
+  "resource_caps": {
+    "CPU_only": true,
+    "threads": 2,
+    "RAM_GiB": 4,
+    "stage_seconds": 1800
+  },
+  "phase_separation": "training/selection/refit audit hook denies all sealed paths and original archives; not absolute security"
+}

@@ -1,0 +1,40 @@
+{
+  "frozen_before_first_03C_fit": true,
+  "Y": {
+    "seed": 42,
+    "RNG": "independent default_rng per task; i8 little endian hashes must match supplied plan",
+    "permutations_per_task": 20,
+    "full_grid": true,
+    "folds": 5,
+    "planned_fits": 4400,
+    "stage": "one complete permutation; <=1800s wall/CPU; candidate checkpoints",
+    "read_scope": "training_inputs/config/src/y only"
+  },
+  "compute": {
+    "CPU_only": true,
+    "threads": 2,
+    "RAM_GiB": 4,
+    "stage_seconds": 1800
+  },
+  "no_primary_refit_or_predict": true,
+  "importance": {
+    "fold_refits": 10,
+    "repeats": 5,
+    "seed": 42,
+    "all_features": true
+  },
+  "random": {
+    "grid": "unchanged full",
+    "seeds": "regression42..51 first passing; classification42 first valid fold",
+    "fallback": "3 only if5 fails gates before fit"
+  },
+  "diagnostics_only": "saved holdout predictions, fixed AD/band/threshold",
+  "bootstrap": {
+    "attempts": 1000,
+    "seed": 42,
+    "sorted_group_ids": true,
+    "paired": true,
+    "no_redraw": true,
+    "percentile": "linear2.5/97.5"
+  }
+}

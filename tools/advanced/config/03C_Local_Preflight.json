@@ -1,0 +1,174 @@
+{
+  "tasks": {
+    "regression": {
+      "permutation_index_plan": [
+        {
+          "iteration": 1,
+          "permutation_index_sha256_le_i8": "76f21106c88b18cbbfa598c5671b779dab3a9930cb997d822ec1f35b747c3a59"
+        },
+        {
+          "iteration": 2,
+          "permutation_index_sha256_le_i8": "e7b42e9e289c16109abdfc1d5e32f5a650ae9eceff6355305091571ec0589712"
+        },
+        {
+          "iteration": 3,
+          "permutation_index_sha256_le_i8": "663e579aadba70595e3f3ac946cd4dbae538918708c576c20b5702167185ec2e"
+        },
+        {
+          "iteration": 4,
+          "permutation_index_sha256_le_i8": "b147dbc7ec3749b5a0dc4b166fc6fec302ceae0bae2c5da038278549955d0a2e"
+        },
+        {
+          "iteration": 5,
+          "permutation_index_sha256_le_i8": "a4fe3b918bd89bb80161fe5d8a3b9b674f9c74aee3f16a4f90fe87a938fdf498"
+        },
+        {
+          "iteration": 6,
+          "permutation_index_sha256_le_i8": "aa39f2c5756c073b48e53276b2c6c7daaab517d68837381bcf2cd314439d4311"
+        },
+        {
+          "iteration": 7,
+          "permutation_index_sha256_le_i8": "9495014e15205ccf7a10b151eb3964937b1c2b4f2ecf3d260ac424a257089977"
+        },
+        {
+          "iteration": 8,
+          "permutation_index_sha256_le_i8": "19731e300e464f967f0bfb9b8410dc9e36d516a6ca0697cd0960e8d3610fe8c3"
+        },
+        {
+          "iteration": 9,
+          "permutation_index_sha256_le_i8": "2522ff34cabdd64cfe2569feb15f8615a28ab3dc95f78089ea929f349a4fcf1c"
+        },
+        {
+          "iteration": 10,
+          "permutation_index_sha256_le_i8": "228be8d550a04c76baa8ad26697a9b779bb23e1d6a27a5e623f59f2e2674d219"
+        },
+        {
+          "iteration": 11,
+          "permutation_index_sha256_le_i8": "6e1a82deb14458ebcc508dd99612723f8f9f2263b10fca5a705e5900e84509a3"
+        },
+        {
+          "iteration": 12,
+          "permutation_index_sha256_le_i8": "90060ef74e2c0b7ee01a2e3cdad356ea73e19a2c7db622b3b18441549a6c453b"
+        },
+        {
+          "iteration": 13,
+          "permutation_index_sha256_le_i8": "e97138def0e99f881e0305dcb06f07ddf9652301256486461b5b80c3ba85af59"
+        },
+        {
+          "iteration": 14,
+          "permutation_index_sha256_le_i8": "0f9e900abaf77f8dde9360dd5c4b906414adf2500e72595c9ea81639023105d7"
+        },
+        {
+          "iteration": 15,
+          "permutation_index_sha256_le_i8": "496404b1998292a69d4492d3ca9091cdf27973be44bb0738c0d18c36a8493677"
+        },
+        {
+          "iteration": 16,
+          "permutation_index_sha256_le_i8": "34688b971aa80679c6dc3c7e2ce8eff088ad48ccf46e96e4b73f885ee5d224d0"
+        },
+        {
+          "iteration": 17,
+          "permutation_index_sha256_le_i8": "e8bbacf195f55223caddd1642092cba68a2a8355d5c676dba49726a5b665519c"
+        },
+        {
+          "iteration": 18,
+          "permutation_index_sha256_le_i8": "b31b03701c353fe8e2f4a047e91e85de49fa600ab8f2076739ae429e3911daf1"
+        },
+        {
+          "iteration": 19,
+          "permutation_index_sha256_le_i8": "e9b46e9be5dd9693efa953b0d88021725a17a6cf9e08d7b5d51686bc4f9d1618"
+        },
+        {
+          "iteration": 20,
+          "permutation_index_sha256_le_i8": "f657a2952a1f5a3d6af71ffc66b5d0defc21b78000d52aac610f59a39558f20d"
+        }
+      ],
+      "train_id_order_sha256": "86c505fafbb8b281540f32c28a0147f6584bf3ac21a3261dcc78738b9e92f83e"
+    },
+    "classification": {
+      "permutation_index_plan": [
+        {
+          "iteration": 1,
+          "permutation_index_sha256_le_i8": "4d371aaf08fa347b8ed2798a9dc9f9e07c39b873350712c3d0800ab8dad2b33f"
+        },
+        {
+          "iteration": 2,
+          "permutation_index_sha256_le_i8": "868b3b85b05a22ebc0d3675d325087981674d2eb3c7a2c243544c642fb14dfb5"
+        },
+        {
+          "iteration": 3,
+          "permutation_index_sha256_le_i8": "0e9da6d044d2a0606a46d9bf3dbb59afd55ae2972882a866c704cc8d3ae5f124"
+        },
+        {
+          "iteration": 4,
+          "permutation_index_sha256_le_i8": "0c3f97c68a0d030966dce1e3bb5c8e0500944e38bf49050abd2f75457f710bb3"
+        },
+        {
+          "iteration": 5,
+          "permutation_index_sha256_le_i8": "45229782d585e29eca49f2a35c674d150d7ef5392d86ee74998d3c246a88602a"
+        },
+        {
+          "iteration": 6,
+          "permutation_index_sha256_le_i8": "a63bb7fd719e883d4f1c1c1706705141db50ced09e637cffabdfeddf32e590fc"
+        },
+        {
+          "iteration": 7,
+          "permutation_index_sha256_le_i8": "27f987c6cf07ec8470c256c77ca34ebcfdcc2a8083d381f7ac26ad76fb81075c"
+        },
+        {
+          "iteration": 8,
+          "permutation_index_sha256_le_i8": "0185cd21e7b798b3b37593c34a43625d7ec338676be0137bdcfa486a46243955"
+        },
+        {
+          "iteration": 9,
+          "permutation_index_sha256_le_i8": "2071621e600db0ab4a6fb23b45a108167ebe16900065cc0fe4c0b36f71d616d1"
+        },
+        {
+          "iteration": 10,
+          "permutation_index_sha256_le_i8": "fb6a4a66f1bdc0c1ef85aabe36c4d5ae26b7a6a0ce951f704530cb3a6dd35d66"
+        },
+        {
+          "iteration": 11,
+          "permutation_index_sha256_le_i8": "e5c41fbc368571def2cd29c032fe30f50536144109aa7b9c8bdcace01a403202"
+        },
+        {
+          "iteration": 12,
+          "permutation_index_sha256_le_i8": "a8d0e76cc707a14aee9780451f1c4506a1073b9162c040ace9266d6c2878855d"
+        },
+        {
+          "iteration": 13,
+          "permutation_index_sha256_le_i8": "299711272f8cc04deb908118e2a63bec654fd385965e4158a08892133573ae15"
+        },
+        {
+          "iteration": 14,
+          "permutation_index_sha256_le_i8": "eb6c065a21d480e7cc6fb152e2f7d3af32b35186934532087f0e1b4ead39df0e"
+        },
+        {
+          "iteration": 15,
+          "permutation_index_sha256_le_i8": "d14027ead4550e149b09572def03e164ad061e79cee915414cbaf59c10fedfa9"
+        },
+        {
+          "iteration": 16,
+          "permutation_index_sha256_le_i8": "1697dc5a9ad9eb65df403f1a07b4d42fdc0cc260793101d9a5d828f1adf15a3d"
+        },
+        {
+          "iteration": 17,
+          "permutation_index_sha256_le_i8": "d4a65a26bd75c829afcfa39b422350dfffb1a2e65386b697746d82bfd3c8ba66"
+        },
+        {
+          "iteration": 18,
+          "permutation_index_sha256_le_i8": "da9ec1903d92c9efbe0b528f696cd2196fd080120e121144f704822374eb1f8b"
+        },
+        {
+          "iteration": 19,
+          "permutation_index_sha256_le_i8": "1aa97f7fbf7d0372b1392106bc2a490490d292a55ea61ea4de094a7aa56d384d"
+        },
+        {
+          "iteration": 20,
+          "permutation_index_sha256_le_i8": "9d99b70ac761dcf52de1b52bd1e95e0da2fe5554e04ffd1f4a059150a22fefc6"
+        }
+      ],
+      "train_id_order_sha256": "abdb01eecaa7b1ccff9608d340104926a78cdf38ed92169c4c4716f6fbf4f6a6"
+    }
+  }
+}

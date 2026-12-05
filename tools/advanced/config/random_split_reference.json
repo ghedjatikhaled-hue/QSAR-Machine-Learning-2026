@@ -1,0 +1,46 @@
+{
+  "CYP3A4": {
+    "random/CYP3A4_membership.csv": {
+      "columns": [
+        "compound_id",
+        "equivalence_group_id",
+        "forced_historical_equivalence_train",
+        "split"
+      ],
+      "rows": 925,
+      "semantic_csv_sha256": "b6e4b7bf24a81a94bb107c452b7d9ea2cf410b0b75075c42b0a75af79053b757"
+    },
+    "random/train_inputs/CYP3A4/cv.csv": {
+      "columns": [
+        "fold",
+        "role",
+        "compound_id",
+        "group_id"
+      ],
+      "rows": 3690,
+      "semantic_csv_sha256": "aae5bdf96bf73caa3ca51463fb8cefb004b37f1a03a061cff6d73268d7cd0a1e"
+    }
+  },
+  "hERG": {
+    "random/hERG_membership.csv": {
+      "columns": [
+        "compound_id",
+        "equivalence_group_id",
+        "forced_historical_equivalence_train",
+        "split"
+      ],
+      "rows": 3034,
+      "semantic_csv_sha256": "df0e8b4ae7cbb89bfacb1f212c83c3ce119942154555788e115980d6ce4594fe"
+    },
+    "random/train_inputs/hERG/cv.csv": {
+      "columns": [
+        "fold",
+        "role",
+        "compound_id",
+        "group_id"
+      ],
+      "rows": 12130,
+      "semantic_csv_sha256": "709640c2dcbba58eb6739eaa72ca9099e2bb1067c8053033e66a46143045a608"
+    }
+  }
+}

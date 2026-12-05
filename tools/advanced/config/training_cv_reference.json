@@ -1,0 +1,57 @@
+{
+  "regression": {
+    "numerical_best_mean": 0.34596466300803597,
+    "winner_mean": 0.34596466300803597,
+    "winner": {
+      "candidate_id": "reg_15",
+      "task": "regression",
+      "model": "RandomForestRegressor",
+      "representation": "Morgan2048",
+      "params": {
+        "max_depth": 12,
+        "max_features": 1.0,
+        "min_samples_leaf": 3,
+        "n_estimators": 200,
+        "n_jobs": 2,
+        "random_state": 42
+      }
+    },
+    "baseline": {
+      "candidate_id": "reg_01",
+      "task": "regression",
+      "model": "DummyRegressor",
+      "representation": "baseline",
+      "params": {
+        "strategy": "mean"
+      }
+    }
+  },
+  "classification": {
+    "numerical_best_mean": 0.6066540281385213,
+    "winner_mean": 0.6066540281385213,
+    "winner": {
+      "candidate_id": "cla_15",
+      "task": "classification",
+      "model": "RandomForestClassifier",
+      "representation": "six_descriptors",
+      "params": {
+        "class_weight": "balanced",
+        "max_depth": null,
+        "max_features": "sqrt",
+        "min_samples_leaf": 3,
+        "n_estimators": 200,
+        "n_jobs": 2,
+        "random_state": 42
+      }
+    },
+    "baseline": {
+      "candidate_id": "cla_01",
+      "task": "classification",
+      "model": "DummyClassifier",
+      "representation": "baseline",
+      "params": {
+        "strategy": "prior"
+      }
+    }
+  }
+}

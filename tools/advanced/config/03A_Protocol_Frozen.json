@@ -1,0 +1,10 @@
+{
+  "datasets": {
+    "regression": {
+      "clean_sha256": "48019011b2d6593a2a5dc2cbaa98397cd89b853191cb582f6557286982616817"
+    },
+    "classification": {
+      "clean_sha256": "9d6f79b608edf41bb71a9d4b34b663e4672f9d47548bfbc22e9051c834e73d1d"
+    }
+  }
+}
