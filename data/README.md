@@ -14,7 +14,7 @@
 أضيف [بيان اللقطة](source_snapshot_manifest.json) لـ54 دفعة CSV الأصلية من الاختبارين المختارين (روابط PubChem وبصمات الملفات وأحجامها فقط). من جذر المستودع:
 
 ```bash
-python tools/fetch_snapshot.py --download --out runs/source_02A
+python tools/fetch_snapshot.py --download --out runs/source_snapshot
 ```
 
 أو للتحقق من ملفات سبق الحصول عليها:
@@ -32,21 +32,21 @@ python tools/fetch_snapshot.py --verify --out /path/to/source_02A
 استرجاع كل الدفعات:
 
 ```bash
-python tools/fetch_snapshot.py --download --out runs/source_02A --report runs/source_download_report.json
+python tools/fetch_snapshot.py --download --out runs/source_snapshot --report runs/source_download_report.json
 ```
 
 استرجاع دفعة واحدة أو دمج ملفات CSV تم تنزيلها من المتصفح (مثال):
 
 ```bash
-python tools/fetch_snapshot.py --download --batch raw/AID588834/batch001.csv --out runs/source_02A
+python tools/fetch_snapshot.py --download --batch raw/AID588834/batch001.csv --out runs/source_snapshot
 python tools/fetch_snapshot.py --import-csv data.csv 'data (1).csv' --batch raw/AID588834/batch001.csv --out runs/source_browser
 ```
 
 التحقق وإعادة اختبار معالجة النقص (محاكاة الاستجابات باستخدام الملفات المحلية فقط):
 
 ```bash
-python tools/fetch_snapshot.py --verify --out runs/source_02A
-python tools/test_fetch_snapshot.py --fixture runs/source_02A --report runs/recovery_tests.json
+python tools/fetch_snapshot.py --verify --out runs/source_snapshot
+python tools/test_fetch_snapshot.py --fixture runs/source_snapshot --report runs/recovery_tests.json
 ```
 
 نجح فحص كل 54 دفعة مؤرشفة ومحاكاة نقص سجلين في كل منها، ونجح دمج الملفين اللذين استرجعهما المؤلف من PubChem في دفعة hERG الأولى. هذا كان اختبارًا حيًا لدفعة واحدة بمساعدة المتصفح. في إعادة الإنتاج الأساسي حُلّ عائق التنزيل عمليًا: 54 استجابة حية في 54 طلبًا، 5,431,920 بايت، مطابقة كاملة للبصمات التاريخية. لا يضمن ذلك توفر المصدر أو عدم تغيره مستقبلًا. لا تعتبر اللقطة الجديدة مطابقة حتى ينجح التحقق لكل ملف. لا ترفع مجلد `runs/` إلى Git.
