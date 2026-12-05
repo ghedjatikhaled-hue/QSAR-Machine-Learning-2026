@@ -1,6 +1,6 @@
 # المراجع العامة — سجل موحّد ومطابقة الإحالات
 
-تستند هذه القائمة إلى المراجع كما وردت في الفصول المعتمدة، وتحافظ على معرفاتها الأصلية وملاحظات الوصول. أجريت في 08A مراجعة حية لهوية الروابط والمعرفات ومصادر رسمية مختارة، مع قيود الوصول الموضحة في سجل reference_identifiers.csv. لا تعني قراءة جميع النصوص الكاملة أو إكمال البيانات غير الموجودة. يتضمن الجدول التالي روابط ومعرفات فريدة، بينما تحفظ القائمة الفصلية كل إحالة إلى مرجعها. يُحسم تنسيق الناشر النهائي في 09A، وتبقى قيود الوصول موثقة. المراجع الداخلية ليست منشورات عامة.
+تستند هذه القائمة إلى المراجع كما وردت في الفصول المعتمدة، وتحافظ على معرفاتها الأصلية وملاحظات الوصول. أجريت في المراجعة العلمية مراجعة حية لهوية الروابط والمعرفات ومصادر رسمية مختارة، مع قيود الوصول الموضحة في سجل reference_identifiers.csv. لا تعني قراءة جميع النصوص الكاملة أو إكمال البيانات غير الموجودة. يتضمن الجدول التالي روابط ومعرفات فريدة، بينما تحفظ القائمة الفصلية كل إحالة إلى مرجعها. يُحسم تنسيق الناشر النهائي في الإخراج النهائي، وتبقى قيود الوصول موثقة. المراجع الداخلية ليست منشورات عامة.
 
 ## سجل الروابط والمعرفات
 
@@ -65,55 +65,55 @@
 
 ## مراجع الفصل 1
 
-**R01-01** — [1.1] IUPAC. Gold Book: quantitative structure–activity relationship. https://doi.org/10.1351/goldbook.QT06977 (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق 05A، وقد كان الوصول المباشر لبعض المصادر محدودًا).
+**R01-01** — [1.1] IUPAC. Gold Book: quantitative structure–activity relationship. https://doi.org/10.1351/goldbook.QT06977 (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق مراجعة المصادر، وقد كان الوصول المباشر لبعض المصادر محدودًا).
 
-**R01-02** — [1.2] Hansch C, Fujita T. ρ–σ–π Analysis. A Method for the Correlation of Biological Activity and Chemical Structure. J Am Chem Soc. 1964;86:1616–1626. https://doi.org/10.1021/ja01062a035 (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق 05A، وقد كان الوصول المباشر لبعض المصادر محدودًا).
+**R01-02** — [1.2] Hansch C, Fujita T. ρ–σ–π Analysis. A Method for the Correlation of Biological Activity and Chemical Structure. J Am Chem Soc. 1964;86:1616–1626. https://doi.org/10.1021/ja01062a035 (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق مراجعة المصادر، وقد كان الوصول المباشر لبعض المصادر محدودًا).
 
-**R01-03** — [1.3] OECD. (Q)SAR Assessment Framework: Guidance for the regulatory assessment of (Quantitative) Structure Activity Relationship models and predictions, Second Edition. 2024. https://doi.org/10.1787/bbdac345-en (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق 05A، وقد كان الوصول المباشر لبعض المصادر محدودًا).
+**R01-03** — [1.3] OECD. (Q)SAR Assessment Framework: Guidance for the regulatory assessment of (Quantitative) Structure Activity Relationship models and predictions, Second Edition. 2024. https://doi.org/10.1787/bbdac345-en (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق مراجعة المصادر، وقد كان الوصول المباشر لبعض المصادر محدودًا).
 
-**R01-04** — [1.4] PubChem BioAssay, NCGC/NCATS NIH, AID1645841 v1r1. https://pubchem.ncbi.nlm.nih.gov/bioassay/1645841 (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق 05A، وقد كان الوصول المباشر لبعض المصادر محدودًا).
+**R01-04** — [1.4] PubChem BioAssay, NCGC/NCATS NIH, AID1645841 v1r1. https://pubchem.ncbi.nlm.nih.gov/bioassay/1645841 (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق مراجعة المصادر، وقد كان الوصول المباشر لبعض المصادر محدودًا).
 
-**R01-05** — [1.5] PubChem BioAssay, NCGC/NIH/NIEHS/NTP, AID588834 v2r1. https://pubchem.ncbi.nlm.nih.gov/bioassay/588834 (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق 05A، وقد كان الوصول المباشر لبعض المصادر محدودًا).
+**R01-05** — [1.5] PubChem BioAssay, NCGC/NIH/NIEHS/NTP, AID588834 v2r1. https://pubchem.ncbi.nlm.nih.gov/bioassay/588834 (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق مراجعة المصادر، وقد كان الوصول المباشر لبعض المصادر محدودًا).
 
-**R01-06** — [1.6] أرشيف البحث الخاص QSAR_Batch_04A، بطاقتا البيانات والنموذج وفهرس الأدلة وملف المقاييس؛ معرفات الأدلة في evidence/claim_register.csv. وملخص الجدوى 01B-R1. لا تمثل إحالة إلى مادة منشورة بعد.
+**R01-06** — [1.6] أرشيف البحث الخاص أرشيف إعادة الإنتاج المرجعية، بطاقتا البيانات والنموذج وفهرس الأدلة وملف المقاييس؛ معرفات الأدلة في evidence/claim_register.csv. وملخص الجدوى تجربة الجدوى الأولية. لا تمثل إحالة إلى مادة منشورة بعد.
 
 ## مراجع الفصل 2
 
-**R02-01** — [2.1] Daylight Chemical Information Systems. SMILES Tutorial. https://www.daylight.com/dayhtml_tutorials/languages/smiles/index.html (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق 05A، وقد كان الوصول المباشر لبعض المصادر محدودًا).
+**R02-01** — [2.1] Daylight Chemical Information Systems. SMILES Tutorial. https://www.daylight.com/dayhtml_tutorials/languages/smiles/index.html (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق مراجعة المصادر، وقد كان الوصول المباشر لبعض المصادر محدودًا).
 
-**R02-02** — [2.2] RDKit. Getting Started with the RDKit in Python; RDKit Cookbook. https://www.rdkit.org/docs/GettingStartedInPython.html ؛ https://www.rdkit.org/docs/Cookbook.html (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق 05A، وقد كان الوصول المباشر لبعض المصادر محدودًا).
+**R02-02** — [2.2] RDKit. Getting Started with the RDKit in Python; RDKit Cookbook. https://www.rdkit.org/docs/GettingStartedInPython.html ؛ https://www.rdkit.org/docs/Cookbook.html (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق مراجعة المصادر، وقد كان الوصول المباشر لبعض المصادر محدودًا).
 
-**R02-03** — [2.3] Heller SR, McNaught A, Pletnev I, Stein S, Tchekhovskoi D. InChI, the IUPAC International Chemical Identifier. J Cheminform. 2015;7:23. https://doi.org/10.1186/s13321-015-0068-4 (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق 05A، وقد كان الوصول المباشر لبعض المصادر محدودًا).
+**R02-03** — [2.3] Heller SR, McNaught A, Pletnev I, Stein S, Tchekhovskoi D. InChI, the IUPAC International Chemical Identifier. J Cheminform. 2015;7:23. https://doi.org/10.1186/s13321-015-0068-4 (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق مراجعة المصادر، وقد كان الوصول المباشر لبعض المصادر محدودًا).
 
-**R02-04** — [2.4] أرشيف QSAR_Batch_04A، Dataset_Card_CYP3A4.json وDataset_Card_hERG.json، قسم conservative_structures وسجل التدقيق. معرفات الأدلة في evidence/claim_register.csv.
+**R02-04** — [2.4] أرشيف أرشيف إعادة الإنتاج المرجعية، Dataset_Card_CYP3A4.json وDataset_Card_hERG.json، قسم conservative_structures وسجل التدقيق. معرفات الأدلة في evidence/claim_register.csv.
 
 ## مراجع الفصل 3
 
-**R03-01** — [3.1] James G, Witten D, Hastie T, Tibshirani R, Taylor J. An Introduction to Statistical Learning with Applications in Python. Springer, 2023. https://www.statlearning.com/ (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق 05A، وقد كان الوصول المباشر لبعض المصادر محدودًا).
+**R03-01** — [3.1] James G, Witten D, Hastie T, Tibshirani R, Taylor J. An Introduction to Statistical Learning with Applications in Python. Springer, 2023. https://www.statlearning.com/ (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق مراجعة المصادر، وقد كان الوصول المباشر لبعض المصادر محدودًا).
 
-**R03-02** — [3.2] NumPy. Statistical functions. https://numpy.org/doc/stable/reference/routines.statistics.html (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق 05A، وقد كان الوصول المباشر لبعض المصادر محدودًا).
+**R03-02** — [3.2] NumPy. Statistical functions. https://numpy.org/doc/stable/reference/routines.statistics.html (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق مراجعة المصادر، وقد كان الوصول المباشر لبعض المصادر محدودًا).
 
-**R03-03** — [3.3] scikit-learn. Model evaluation: quantifying the quality of predictions. https://scikit-learn.org/stable/modules/model_evaluation.html (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق 05A، وقد كان الوصول المباشر لبعض المصادر محدودًا).
+**R03-03** — [3.3] scikit-learn. Model evaluation: quantifying the quality of predictions. https://scikit-learn.org/stable/modules/model_evaluation.html (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق مراجعة المصادر، وقد كان الوصول المباشر لبعض المصادر محدودًا).
 
-**R03-04** — [3.4] scikit-learn. Common pitfalls and recommended practices. https://scikit-learn.org/stable/common_pitfalls.html (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق 05A، وقد كان الوصول المباشر لبعض المصادر محدودًا).
+**R03-04** — [3.4] scikit-learn. Common pitfalls and recommended practices. https://scikit-learn.org/stable/common_pitfalls.html (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق مراجعة المصادر، وقد كان الوصول المباشر لبعض المصادر محدودًا).
 
-**R03-05** — [3.5] أرشيف QSAR_Batch_04A، Model_Card_hERG.json، ومقاييس الاختبار الداخلي المعاد إنتاجها. فهرس الإحالات في evidence/claim_register.csv.
+**R03-05** — [3.5] أرشيف أرشيف إعادة الإنتاج المرجعية، Model_Card_hERG.json، ومقاييس الاختبار الداخلي المعاد إنتاجها. فهرس الإحالات في evidence/claim_register.csv.
 
 ## مراجع الفصل 4
 
-**R04-01** — [4.1] Python Software Foundation. Python Tutorial: Virtual Environments and Packages; Python Tutorial. https://docs.python.org/3/tutorial/venv.html ؛ https://docs.python.org/3/tutorial/ (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق 05A، وقد كان الوصول المباشر لبعض المصادر محدودًا).
+**R04-01** — [4.1] Python Software Foundation. Python Tutorial: Virtual Environments and Packages; Python Tutorial. https://docs.python.org/3/tutorial/venv.html ؛ https://docs.python.org/3/tutorial/ (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق مراجعة المصادر، وقد كان الوصول المباشر لبعض المصادر محدودًا).
 
-**R04-02** — [4.2] RDKit. Installation and Getting Started. https://www.rdkit.org/docs/Install.html ؛ https://www.rdkit.org/docs/GettingStartedInPython.html (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق 05A، وقد كان الوصول المباشر لبعض المصادر محدودًا).
+**R04-02** — [4.2] RDKit. Installation and Getting Started. https://www.rdkit.org/docs/Install.html ؛ https://www.rdkit.org/docs/GettingStartedInPython.html (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق مراجعة المصادر، وقد كان الوصول المباشر لبعض المصادر محدودًا).
 
-**R04-03** — [4.3] NumPy. User guide. https://numpy.org/doc/stable/user/ (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق 05A، وقد كان الوصول المباشر لبعض المصادر محدودًا).
+**R04-03** — [4.3] NumPy. User guide. https://numpy.org/doc/stable/user/ (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق مراجعة المصادر، وقد كان الوصول المباشر لبعض المصادر محدودًا).
 
-**R04-04** — [4.4] pandas. Getting started. https://pandas.pydata.org/docs/getting_started/index.html (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق 05A، وقد كان الوصول المباشر لبعض المصادر محدودًا).
+**R04-04** — [4.4] pandas. Getting started. https://pandas.pydata.org/docs/getting_started/index.html (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق مراجعة المصادر، وقد كان الوصول المباشر لبعض المصادر محدودًا).
 
-**R04-05** — [4.5] scikit-learn. Getting Started; Common pitfalls and recommended practices. https://scikit-learn.org/stable/getting_started.html ؛ https://scikit-learn.org/stable/common_pitfalls.html (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق 05A، وقد كان الوصول المباشر لبعض المصادر محدودًا).
+**R04-05** — [4.5] scikit-learn. Getting Started; Common pitfalls and recommended practices. https://scikit-learn.org/stable/getting_started.html ؛ https://scikit-learn.org/stable/common_pitfalls.html (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق مراجعة المصادر، وقد كان الوصول المباشر لبعض المصادر محدودًا).
 
-**R04-06** — [4.6] Matplotlib. Quick start guide. https://matplotlib.org/stable/users/explain/quick_start.html (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق 05A، وقد كان الوصول المباشر لبعض المصادر محدودًا).
+**R04-06** — [4.6] Matplotlib. Quick start guide. https://matplotlib.org/stable/users/explain/quick_start.html (مراجعة الرابط: 2026-12-04؛ وفق سجل تحقق مراجعة المصادر، وقد كان الوصول المباشر لبعض المصادر محدودًا).
 
-**R04-07** — [4.7] أرشيف QSAR_Batch_04A، مقارنة البيئة وقفل المتطلبات وسجل الاختبارات، وoutputs/environment.json للأمثلة الحالية.
+**R04-07** — [4.7] أرشيف أرشيف إعادة الإنتاج المرجعية، مقارنة البيئة وقفل المتطلبات وسجل الاختبارات، وoutputs/environment.json للأمثلة الحالية.
 
 ## مراجع الفصل 5
 
@@ -127,9 +127,9 @@
 
 **R05-05** — [5.5] PubChem. PUG REST Tutorial. https://pubchem.ncbi.nlm.nih.gov/docs/pug-rest-tutorial (مراجعة 2026-12-04).
 
-**R05-06** — [5.6] NCBI. Policies and disclaimers. https://www.ncbi.nlm.nih.gov/home/about/policies/ (نسخة السياسة محفوظة في 02A بتاريخ 2026-12-02؛ لم يُعد تنزيلها أثناء التطبيق).
+**R05-06** — [5.6] NCBI. Policies and disclaimers. https://www.ncbi.nlm.nih.gov/home/about/policies/ (نسخة السياسة محفوظة في تدقيق البيانات بتاريخ 2026-12-02؛ لم يُعد تنزيلها أثناء التطبيق).
 
-**R05-07** — [5.7] أدلة المشروع: 02A، `config/source_rules.json` و`02A_Source_Rights.md` و`audit/AID*/summary.json`؛ بطاقتا البيانات 04A. تربط `evidence/input_manifest.csv` كل ملف بالأرشيف وبصمته.
+**R05-07** — [5.7] أدلة المشروع: تدقيق البيانات، `config/source_rules.json` و`02A_Source_Rights.md` و`audit/AID*/summary.json`؛ بطاقتا البيانات إعادة الإنتاج المرجعية. تربط `evidence/input_manifest.csv` كل ملف بالأرشيف وبصمته.
 
 ## مراجع الفصل 6
 
@@ -137,9 +137,9 @@
 
 **R06-02** — [6.2] BindingDB. FAQ and documentation of affinity data. https://bindingdb.org/rwd/bind/FAQ2.jsp (مراجعة 2026-12-04).
 
-**R06-03** — [6.3] Cheng Y, Prusoff WH. Relationship between the inhibition constant (Ki) and the concentration of inhibitor which causes 50 per cent inhibition (I50) of an enzymatic reaction. Biochem Pharmacol. 1973;22:3099–3108. https://doi.org/10.1016/0006-2952(73)90196-2 (مرجع نظري؛ التحقق الببليوغرافي النهائي ضمن 08A).
+**R06-03** — [6.3] Cheng Y, Prusoff WH. Relationship between the inhibition constant (Ki) and the concentration of inhibitor which causes 50 per cent inhibition (I50) of an enzymatic reaction. Biochem Pharmacol. 1973;22:3099–3108. https://doi.org/10.1016/0006-2952(73)90196-2 (مرجع نظري؛ التحقق الببليوغرافي النهائي ضمن المراجعة العلمية).
 
-**R06-04** — [6.4] PubChem BioAssay AID1645841 وAID588834؛ وصف المصدر وقواعد QC محفوظان في 02A، وبطاقتا البيانات 04A. https://pubchem.ncbi.nlm.nih.gov/bioassay/1645841 ؛ https://pubchem.ncbi.nlm.nih.gov/bioassay/588834 (لقطة 2026-12-02).
+**R06-04** — [6.4] PubChem BioAssay AID1645841 وAID588834؛ وصف المصدر وقواعد QC محفوظان في تدقيق البيانات، وبطاقتا البيانات إعادة الإنتاج المرجعية. https://pubchem.ncbi.nlm.nih.gov/bioassay/1645841 ؛ https://pubchem.ncbi.nlm.nih.gov/bioassay/588834 (لقطة 2026-12-02).
 
 **R06-05** — [6.5] `03A_EDA_Summary.json`، قسم `hERG_source_context`؛ مرجع الجرعات التدريبية، لا قيم اختبار جديدة. `evidence/input_manifest.csv` لتتبع النسخ والبصمات.
 
@@ -151,7 +151,7 @@
 
 **R07-03** — [7.3] OECD. (Q)SAR Assessment Framework, Second Edition, 2024. https://doi.org/10.1787/bbdac345-en (مرجع إطار عام؛ ليس اعتمادًا تنظيميًا للمشروع).
 
-**R07-04** — [7.4] أرشيف 02A، `config/source_rules.json` وملفا `audit/AID1645841/summary.json` و`audit/AID588834/summary.json`. بطاقتا البيانات وفهرس الأدلة 04A. مصادر ومفاتيح التتبع محفوظة في `evidence/input_manifest.csv`.
+**R07-04** — [7.4] أرشيف تدقيق البيانات، `config/source_rules.json` وملفا `audit/AID1645841/summary.json` و`audit/AID588834/summary.json`. بطاقتا البيانات وفهرس الأدلة إعادة الإنتاج المرجعية. مصادر ومفاتيح التتبع محفوظة في `evidence/input_manifest.csv`.
 
 ## مراجع الفصل 8
 
@@ -161,7 +161,7 @@
 
 **R08-03** — [8.3] scikit-learn. Common pitfalls and recommended practices. https://scikit-learn.org/stable/common_pitfalls.html (مراجعة 2026-12-04).
 
-**R08-04** — [8.4] `03A_Feature_Summary.json` و`config/feature_schema.json` وملفات `train_descriptors.csv` في 03A؛ فهرس 04A لتتبع الأدلة. `evidence/input_manifest.csv` يحدد الأعضاء الأصلية وبصماتها.
+**R08-04** — [8.4] `03A_Feature_Summary.json` و`config/feature_schema.json` وملفات `train_descriptors.csv` في إعداد الميزات والتقسيم؛ فهرس إعادة الإنتاج المرجعية لتتبع الأدلة. `evidence/input_manifest.csv` يحدد الأعضاء الأصلية وبصماتها.
 
 ## مراجع الفصل 9
 
@@ -173,7 +173,7 @@
 
 **R09-04** — [9.4] RDKit. Butina clustering and MurckoScaffold. https://www.rdkit.org/docs/source/rdkit.ML.Cluster.Butina.html ؛ https://www.rdkit.org/docs/source/rdkit.Chem.Scaffolds.MurckoScaffold.html (مراجعة 2026-12-04).
 
-**R09-05** — [9.5] أدلة 03A: `03A_Feature_Summary.json` و`03A_EDA_Summary.json` و`03A_Split_Summary.json` و`eda/hERG_identical_fingerprints_other_groups_TRAIN.csv`؛ النسخ وبصماتها في `evidence/input_manifest.csv`.
+**R09-05** — [9.5] أدلة إعداد الميزات والتقسيم: `03A_Feature_Summary.json` و`03A_EDA_Summary.json` و`03A_Split_Summary.json` و`eda/hERG_identical_fingerprints_other_groups_TRAIN.csv`؛ النسخ وبصماتها في `evidence/input_manifest.csv`.
 
 ## مراجع الفصل 10
 
@@ -181,7 +181,7 @@
 
 **R10-02** — [10.2] scikit-learn. Common pitfalls and recommended practices. https://scikit-learn.org/stable/common_pitfalls.html (مراجعة 2026-12-04).
 
-**R10-03** — [10.3] أدلة 03A: `03A_EDA_Summary.json` و`03A_Split_Summary.json` وملفات `train_features.npz` و`train_labels.csv` و`train_descriptors.csv` و`train_compounds.csv`. نسخة التدريب فقط موثقة في `evidence/input_manifest.csv`؛ إعادة الإنتاج المرجعية محفوظة في 04A.
+**R10-03** — [10.3] أدلة إعداد الميزات والتقسيم: `03A_EDA_Summary.json` و`03A_Split_Summary.json` وملفات `train_features.npz` و`train_labels.csv` و`train_descriptors.csv` و`train_compounds.csv`. نسخة التدريب فقط موثقة في `evidence/input_manifest.csv`؛ إعادة الإنتاج المرجعية محفوظة في إعادة الإنتاج المرجعية.
 
 ## مراجع الفصل 11
 
@@ -189,7 +189,7 @@
 
 **R11-02** — [11.2] scikit-learn, Common pitfalls: https://scikit-learn.org/stable/common_pitfalls.html (2026-12-04).
 
-**R11-03** — [11.3] سجل التقسيم والبروتوكول المقفل من 04A؛ جدول تتبع الأدلة [د11-01، د11-02] داخل الحزمة.
+**R11-03** — [11.3] سجل التقسيم والبروتوكول المقفل من إعادة الإنتاج المرجعية؛ جدول تتبع الأدلة [د11-01، د11-02] داخل الحزمة.
 
 ## مراجع الفصل 12
 
@@ -197,7 +197,7 @@
 
 **R12-02** — [12.2] Breiman L. Random Forests. Machine Learning 45, 5–32 (2001). DOI: 10.1023/A:1010933404324.
 
-**R12-03** — [12.3] بروتوكول البحث وملخص المرشحين وملفات OOF ونتائج الاختبار من 04A [د12-01، د12-02].
+**R12-03** — [12.3] بروتوكول البحث وملخص المرشحين وملفات OOF ونتائج الاختبار من إعادة الإنتاج المرجعية [د12-01، د12-02].
 
 ## مراجع الفصل 13
 
@@ -205,7 +205,7 @@
 
 **R13-02** — [13.2] scikit-learn, Metrics and scoring: https://scikit-learn.org/stable/modules/model_evaluation.html (2026-12-04).
 
-**R13-03** — [13.3] بروتوكول 03A المقفل وملخص المرشحين ومقاييس 04A [د13-01 إلى د13-03].
+**R13-03** — [13.3] بروتوكول إعداد الميزات والتقسيم المقفل وملخص المرشحين ومقاييس إعادة الإنتاج المرجعية [د13-01 إلى د13-03].
 
 ## مراجع الفصل 14
 
@@ -213,7 +213,7 @@
 
 **R14-02** — [14.2] scikit-learn, r2_score: https://scikit-learn.org/stable/modules/generated/sklearn.metrics.r2_score.html (2026-12-04).
 
-**R14-03** — [14.3] التنبؤات وOOF ومقاييس 04A [د14-01 إلى د14-03].
+**R14-03** — [14.3] التنبؤات وOOF ومقاييس إعادة الإنتاج المرجعية [د14-01 إلى د14-03].
 
 ## مراجع الفصل 15
 
@@ -221,7 +221,7 @@
 
 **R15-02** — [15.2] scikit-learn, Cross-validation: https://scikit-learn.org/stable/modules/cross_validation.html (2026-12-04).
 
-**R15-03** — [15.3] شبكة المرشحين والبروتوكول والأقفال والتنبؤات OOF من 04A [د15-01 إلى د15-03].
+**R15-03** — [15.3] شبكة المرشحين والبروتوكول والأقفال والتنبؤات OOF من إعادة الإنتاج المرجعية [د15-01 إلى د15-03].
 
 ## مراجع الفصل 16
 
@@ -231,7 +231,7 @@
 
 **R16-03** — [16.3] Efron B., Tibshirani R. An Introduction to the Bootstrap. Chapman & Hall/CRC, 1993. مرجع منهجي للتوسع؛ فواصل المشروع معرفة حسب بروتوكول المجموعات.
 
-**R16-04** — [16.4] نتائج Y وBootstrap والمقارنة العشوائية وتقرير 04A [د16-01 إلى د16-05].
+**R16-04** — [16.4] نتائج Y وBootstrap والمقارنة العشوائية وتقرير إعادة الإنتاج المرجعية [د16-01 إلى د16-05].
 
 ## مراجع الفصل 17
 
@@ -239,7 +239,7 @@
 
 **R17-02** — [17.2] scikit-learn, Metrics and scoring: https://scikit-learn.org/stable/modules/model_evaluation.html (2026-12-04).
 
-**R17-03** — [17.3] جداول AD وBootstrap والحزام والاعتمادية وبطاقات النماذج من 04A [د17-01 إلى د17-04].
+**R17-03** — [17.3] جداول AD وBootstrap والحزام والاعتمادية وبطاقات النماذج من إعادة الإنتاج المرجعية [د17-01 إلى د17-04].
 
 ## مراجع الفصل 18
 
@@ -249,7 +249,7 @@
 
 **R18-03** — [18.3] SHAP, TreeExplainer: https://shap.readthedocs.io/en/stable/generated/shap.TreeExplainer.html (2026-12-04؛ شرح مفاهيمي، لا تنفيذ في البحث).
 
-**R18-04** — [18.4] ملفات التفسير الفعلية وملخص 03C المعاد تدقيقه في 04A [د18-01، د18-02].
+**R18-04** — [18.4] ملفات التفسير الفعلية وملخص التحقق المتقدم المعاد تدقيقه في إعادة الإنتاج المرجعية [د18-01، د18-02].
 
 ## مراجع الفصل 19
 
@@ -259,7 +259,7 @@
 
 **R19-03** — PubChem AID 588834. qHTS assay for small molecule inhibitors of the human hERG channel activity. https://pubchem.ncbi.nlm.nih.gov/bioassay/588834 (تعريف الاختبار وبطاقة البيانات المؤرشفة).
 
-**R19-04** — دليل المشروع: بطاقتا النموذج وملفات AD والتنبؤات المعادة في 04A، وإحالات د19-01 إلى د19-03 في سجل الأدلة. المجلد الأول من السلسلة مرجع تكميلي اختياري وليس مصدرًا لدرجات إرساء في هذا الفصل.
+**R19-04** — دليل المشروع: بطاقتا النموذج وملفات AD والتنبؤات المعادة في إعادة الإنتاج المرجعية، وإحالات د19-01 إلى د19-03 في سجل الأدلة. المجلد الأول من السلسلة مرجع تكميلي اختياري وليس مصدرًا لدرجات إرساء في هذا الفصل.
 
 ## مراجع الفصل 20
 
@@ -281,14 +281,14 @@
 
 **R21-04** — OECD (2024). (Q)SAR Assessment Framework. https://doi.org/10.1787/bbdac345-en
 
-**R21-05** — بطاقات البيانات والنماذج، تقرير 04A وفهرس الأدلة المؤرشف؛ روابط الملفات المحلية في سجل الادعاءات.
+**R21-05** — بطاقات البيانات والنماذج، تقرير إعادة الإنتاج المرجعية وفهرس الأدلة المؤرشف؛ روابط الملفات المحلية في سجل الادعاءات.
 
 ## مراجع الفصل 22
 
-**R22-01** — PubChem AID1645841، Cytochrome P450 family 3 subfamily A member 4 (CYP3A4) small molecule antagonists: https://pubchem.ncbi.nlm.nih.gov/bioassay/1645841 ؛ وAID588834، qHTS assay for small molecule inhibitors of human hERG channel activity: https://pubchem.ncbi.nlm.nih.gov/bioassay/588834. اعتمدت تفاصيل اللقطتين وقواعد القياس على وثائق 02A وبطاقات 04A المحفوظة؛ مراجعة السجلات الرسمية 2026-12-04، لا تنزيل نشاط جديد.
+**R22-01** — PubChem AID1645841، Cytochrome P450 family 3 subfamily A member 4 (CYP3A4) small molecule antagonists: https://pubchem.ncbi.nlm.nih.gov/bioassay/1645841 ؛ وAID588834، qHTS assay for small molecule inhibitors of human hERG channel activity: https://pubchem.ncbi.nlm.nih.gov/bioassay/588834. اعتمدت تفاصيل اللقطتين وقواعد القياس على وثائق تدقيق البيانات وبطاقات إعادة الإنتاج المرجعية المحفوظة؛ مراجعة السجلات الرسمية 2026-12-04، لا تنزيل نشاط جديد.
 
 **R22-02** — OECD (2024). (Q)SAR Assessment Framework, second edition. https://doi.org/10.1787/bbdac345-en
 
 **R22-03** — RDKit Documentation. https://www.rdkit.org/docs/ ؛ scikit-learn. https://scikit-learn.org/stable/ (وثائق متغيرة؛ الإصدارات الفعلية وقفل المرجع في الحزمة).
 
-**R22-04** — الأدلة الأصلية: أرشيف 01B-R1 و02A و03A و03B و03C و04A، وبطاقات البيانات والنماذج و`04A_Evidence_Index.csv`، وأدلة المختبرين `ch19.json` و`ch22.json`. يحدد `evidence_manifest.csv` اسم الأرشيف والعضو والبصمة، ويحدد `claim_register.csv` نطاق الاستنتاج وملفه. لا تعني إتاحة المخطوط الخاص الموافقة على نشر البيانات الخام أو النماذج.
+**R22-04** — الأدلة الأصلية: أرشيف تجربة الجدوى الأولية وتدقيق البيانات وإعداد الميزات والتقسيم والنمذجة الأساسية والتحقق المتقدم وإعادة الإنتاج المرجعية، وبطاقات البيانات والنماذج و`04A_Evidence_Index.csv`، وأدلة المختبرين `ch19.json` و`ch22.json`. يحدد `evidence_manifest.csv` اسم الأرشيف والعضو والبصمة، ويحدد `claim_register.csv` نطاق الاستنتاج وملفه. لا تعني إتاحة المخطوط الخاص الموافقة على نشر البيانات الخام أو النماذج.
